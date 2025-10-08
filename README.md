@@ -1,8 +1,10 @@
 ## Hi there 👋
 
-Practicing Github
+I am a 3rd year mechanical engineering student enrolled at California State University, Fresno. I am a research assistant for Dr. Milhim.
 
-### TITLE TEXT HERE
+### Projects
+* Citrus harvesting system
+
 <!--
 **nempis-gemerl/nempis-gemerl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
